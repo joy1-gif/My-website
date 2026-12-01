@@ -1,0 +1,29 @@
+
+
+.body { background: #f0f0f0; font-family: Arial, sans-serif; 
+  
+}
+.main-container { background: white; padding: 15px; border: 2px solid black; 
+
+}
+.header-box { background: black; color: white; padding: 30px; 
+
+}
+.header-box h1 { font-size: 1.8rem; font-weight: bold; 
+
+}
+.photo-box, .details-box, .link-box { background: black; color: white; min-height: 320px; 
+
+}
+.profile-photo { width: 220px; height: 220px; object-fit: cover; border-radius: 50%; border: 4px solid white; cursor: pointer; 
+
+}
+.details-box h3 { font-style: italic;
+
+}
+.link-boxa {text-align: left;
+
+}
+.footer-box {background: black; color: white;padding:12px;
+
+}
